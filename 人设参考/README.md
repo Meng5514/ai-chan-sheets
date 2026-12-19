@@ -53,7 +53,7 @@
 | 16 | MiMo 兔娘（@Immyxxr · 女仆装） | 小米 / MiMo | 银白长卷发软垂兔耳，橙色 mi 发徽，橙白女仆装，围裙写 Xiaomi MiMo | [16_MiMo兔娘_女仆装](characters/16_MiMo兔娘_女仆装.md) |
 | 17 | LongCat 娘 | 美团 / LongCat | 银白高马尾绿挑染，绿猫耳绿眼，黄色连帽外套，黑色猫尾绿尾尖 | [17_LongCat娘_美团龙猫_现代外套](characters/17_LongCat娘_美团龙猫_现代外套.md) |
 | 18 | Mistral 娘 | Mistral AI | 蜂蜜金长卷发猫娘，酒红羽饰宽檐帽，红白金火枪手装，法棍剑 | [18_Mistral娘_法棍猫猫](characters/18_Mistral娘_法棍猫猫.md) |
-| 19A | Muse 娘 | Meta AI / Muse | 象牙白蓝层鲍伯头，羊驼耳，圆框眼镜，无限符号发夹，蓝白机能外套 | [19A_Muse娘_Meta_AI](characters/19A_Muse娘_Meta_AI.md) |
+| 19A | Muse 娘 | Meta AI / Muse | 象牙白蓝层波波头，羊驼耳，圆框眼镜，无限符号发夹，蓝白机能外套 | [19A_Muse娘_Meta_AI](characters/19A_Muse娘_Meta_AI.md) |
 | 19B | Muse 娘 · 雪鸮居家形态 | Meta AI / Muse | 象牙白蓬松短发，雪鸮斑点羽耳，金丝圆框眼镜推到额上，针织开衫居家装 | [19B_Muse娘_雪鸮居家形态](characters/19B_Muse娘_雪鸮居家形态.md) |
 
 ## 授权状态速查
